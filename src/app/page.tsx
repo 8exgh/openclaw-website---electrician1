@@ -7,6 +7,12 @@ export default function Home() {
       <header className="pt-16 pb-10 border-b border-line">
         <div className="text-sm font-medium text-brand">{site.businessName}</div>
         <h1 className="mt-3 text-4xl font-semibold tracking-tight">{site.tagline}</h1>
+        <p className="mt-4 text-muted">
+          Licensed &amp; insured · {site.location} ·{" "}
+          <a className="text-brand font-medium" href={site.phoneHref}>
+            {site.phone}
+          </a>
+        </p>
       </header>
 
       <section className="py-12">
@@ -16,7 +22,8 @@ export default function Home() {
       </section>
 
       <footer className="py-10 border-t border-line text-sm text-muted">
-        {site.businessName}
+        {site.businessName} · {site.owner} · {site.location} ·{" "}
+        <a className="text-brand" href={site.phoneHref}>{site.phone}</a>
       </footer>
     </main>
   );
